@@ -21,7 +21,7 @@ A simple, responsive museum-style image gallery with a click-to-open lightbox. B
 ## Project files
 
 ```text
-museum-gallery/
+museumGallery//
 ├── index.html
 ├── styles.css
 ├── script.js
